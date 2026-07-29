@@ -1,1 +1,1 @@
-# ESP32-Lab
+# CardPuter-ESP32-Lab
